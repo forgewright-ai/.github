@@ -15,4 +15,4 @@ A local-first AI CLI for Linux and macOS that runs models, answers questions and
 
 A Linux desktop shell and AI harness for managing apps, windows and files with keyboard shortcuts or plain language.
 
-[Source only](https://github.com/forgewright-ai/sks/releases) · [Setup](https://github.com/forgewright-ai/sks/blob/main/README.md#before-you-install) · [License](https://github.com/forgewright-ai/sks/blob/main/NOTICE)
+[v0.247](https://github.com/forgewright-ai/sks/releases/tag/v0.247) · [Setup](https://github.com/forgewright-ai/sks/blob/main/README.md#before-you-install) · [License](https://github.com/forgewright-ai/sks/blob/main/NOTICE)
