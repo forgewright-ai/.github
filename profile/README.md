@@ -4,22 +4,30 @@
 
 <p align="center"><strong>a working environment for people and AI agents</strong></p>
 
-### spark · Terminal
+<h3 align="center"><a href="https://github.com/forgewright-ai/spark"><img src="https://raw.githubusercontent.com/forgewright-ai/.github/main/profile/sk.svg" alt="sk" width="520"></a></h3>
 
-As an operator, ask local AI for a command at the prompt. Review it, make any edits and decide whether to run it.
+<p align="center">
+  <strong>Local-first AI CLI and infrastructure for Linux and macOS</strong><br>
+  Chat with a local model and review commands it suggests at your prompt.
+</p>
 
-### fire · Workspace
+<p align="center">
+  <a href="https://github.com/forgewright-ai/spark"><strong>sk</strong></a> ·
+  <a href="https://github.com/forgewright-ai/spark/releases/tag/v1.131">v1.131</a> ·
+  <a href="https://github.com/forgewright-ai/spark/blob/main/docs/INSTALL.md">Install guide</a> ·
+  <a href="https://github.com/forgewright-ai/spark/blob/main/NOTICE">License</a>
+</p>
 
-As a creator, keep your notes, files and tools together. Move from a conversation with an agent to a first draft without losing your place.
+<h3 align="center"><a href="https://github.com/forgewright-ai/sks"><img src="https://raw.githubusercontent.com/forgewright-ai/.github/main/profile/sks.svg" alt="sks" width="520"></a></h3>
 
-### forge · Agent infrastructure
+<p align="center">
+  <strong>Linux desktop shell and AI harness</strong><br>
+  Manage apps, windows and files by keyboard or ask a local model for help.
+</p>
 
-As an orchestrator, give agents a shared goal, set limits on what each can do and decide which results to keep.
-
----
-
-**Available today**
-
-[sk](https://github.com/forgewright-ai/spark) · [Release v1.131](https://github.com/forgewright-ai/spark/releases/tag/v1.131) · [sk program license](https://github.com/forgewright-ai/spark/blob/main/NOTICE)
-
-[sks](https://github.com/forgewright-ai/sks) · Source only · [sks program license](https://github.com/forgewright-ai/sks/blob/main/NOTICE)
+<p align="center">
+  <a href="https://github.com/forgewright-ai/sks"><strong>sks</strong></a> ·
+  <a href="https://github.com/forgewright-ai/sks/releases">Source only</a> ·
+  <a href="https://github.com/forgewright-ai/sks/blob/main/README.md#before-you-install">Setup</a> ·
+  <a href="https://github.com/forgewright-ai/sks/blob/main/NOTICE">License</a>
+</p>
