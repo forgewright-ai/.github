@@ -1,17 +1,25 @@
-<img src="https://raw.githubusercontent.com/forgewright-ai/spark/main/assets/banner.svg" alt="spark" width="400">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/forgewright-ai/.github/main/profile/forgewright.png" alt="Forgewright" width="880">
+</p>
 
-AI on the edge, at no cost. spark turns a Linux or macOS machine you own
-into a private AI: no account, no cloud, nothing leaves. `spark chat` is
-the front door. The prompt line is the surprise: ask, press Enter, and the
-command is in your line.
+<p align="center"><strong>a working environment for people and AI agents</strong></p>
 
-```sh
-curl -fsSL https://github.com/forgewright-ai/spark/releases/latest/download/get | sh
-```
+### spark · Terminal
 
-- [spark](https://github.com/forgewright-ai/spark) -- the repository: the code, the model list, the roadmap
-- [spark.forgewright.ai](https://spark.forgewright.ai) -- the page: the docs, the model list, the demos
-- [Discussions](https://github.com/forgewright-ai/spark/discussions) -- ask a question, show what you made, suggest an idea
-- [CONTRIBUTING.md](https://github.com/forgewright-ai/spark/blob/main/docs/CONTRIBUTING.md) -- a model row is a pull request
+As an operator, ask local AI for a command at the prompt. Review it, make any edits and decide whether to run it.
 
-MIT. Built with Claude.
+### fire · Workspace
+
+As a creator, keep your notes, files and tools together. Move from a conversation with an agent to a first draft without losing your place.
+
+### forge · Agent infrastructure
+
+As an orchestrator, give agents a shared goal, set limits on what each can do and decide which results to keep.
+
+---
+
+**Available today**
+
+[sk](https://github.com/forgewright-ai/spark) · [Release v1.131](https://github.com/forgewright-ai/spark/releases/tag/v1.131) · [sk program license](https://github.com/forgewright-ai/spark/blob/main/NOTICE)
+
+[sks](https://github.com/forgewright-ai/sks) · Source only · [sks program license](https://github.com/forgewright-ai/sks/blob/main/NOTICE)
